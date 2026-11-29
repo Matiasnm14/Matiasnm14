@@ -30,12 +30,12 @@ Discord: ................ Matiasnm14
 # GitHub Stats ────────────────────────────────────────────────
 Repos.Owned: ............... 13
 Repos.Contributed.Recent: .. 2
-Commits: ................... 110
-Lines.Net: ................. 266,602
+Commits: ................... 111
+Lines.Net: ................. 274,057
 ```
 
 ```diff
-++ Lines.Added: ............... 278,621
--- Lines.Removed: ............. 12,019
+++ Lines.Added: ............... 288,140
+-- Lines.Removed: ............. 14,083
 ```
 <!-- GITHUB-STATS:END -->
